@@ -335,8 +335,6 @@ document.addEventListener('DOMContentLoaded', () => {
     animate();
   };
 
-  // Run Three.js initializer
-  initThreeScene();
 
   // =========================================================================
   // 2. HERO TYPEWRITER EFFECT
